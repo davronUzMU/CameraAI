@@ -1,0 +1,19 @@
+﻿# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider / VSCode
+.idea/
+.vscode/
+
+# Publish
+publish/
+
+# OS
+Thumbs.db
+.DS_Store
